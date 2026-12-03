@@ -6,6 +6,3 @@ Pequeño jardín de flores animadas. Las flores aparecen y se desvanecen suaveme
 
 Abre `index.html` en un navegador o publica el repositorio con GitHub Pages.
 
-## Créditos
-
-Basado en la idea de [edu5975/flores-amarillas](https://github.com/edu5975/flores-amarillas); código adaptado para este proyecto.
